@@ -1,0 +1,39 @@
+# Local build outputs and test evidence, not source
+/build/
+/.build/
+/out/
+/dist/
+/evidence/
+/verification-*/
+/focus-retest/
+/renders/
+/run-*/
+*.class
+*.jar
+*.zip
+*.log
+hs_err_pid*
+
+# Host copies, disposable profiles and local Ghidra projects
+/ghidra_*/
+/Ghidra/
+/runtime/
+/profile/
+/fixture-projects/
+*.gpr
+*.rep/
+*.gzf
+
+# Local tooling, editor state and macOS metadata
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
+.DS_Store
+._*
+__MACOSX/
+*~
