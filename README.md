@@ -2,8 +2,6 @@
 
 RIVETWREN adds a dockable Find bar to Ghidra’s Decompiler. When the same name turns up in a comment, a declaration and half a dozen expressions, you can skim the matching lines without losing your place.
 
-**Project credit:** SN8KE
-
 ## Finding a match
 
 With the plugin enabled, open **Window → Decompiler Find** (⌥⇧⌘F on macOS). Type a name, a few words from a comment, or even a fragment like `return 7;`. The count updates as you type. The cursor stays put until you choose a match.
